@@ -30,10 +30,10 @@ import java.time.LocalDateTime
 class ExceptionApiController {
 
     @GetMapping("/hello")
-    fun hello(){
-        val list = mutableListOf<String>()
-        val temp = list[0]
-
+    fun hello(): String {
+        // val list = mutableListOf<String>()
+        // val temp = list[0]
+        return "hello"
     }
 
     @GetMapping("")
