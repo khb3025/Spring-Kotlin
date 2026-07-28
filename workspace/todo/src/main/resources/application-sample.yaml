@@ -1,0 +1,13 @@
+spring:
+  application:
+    name: todo
+
+# Swagger / OpenAPI 설정
+springdoc:
+  api-docs:
+    path: /v3/api-docs
+  swagger-ui:
+    path: /swagger-ui.html
+  info:
+    title: Todo API
+    version: 1.0.0
